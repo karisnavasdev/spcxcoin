@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SPCX Coin — the ultimate SpaceX-inspired meme token on Solana. To the stars and beyond." />
+  <title>SPCXCOIN | To the Stars and Beyond</title>
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="#hero" class="brand">
+      <img src="logo.png" alt="SPCXCOIN logo" width="48" height="48" />
+      <span>SPCXCOIN</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#howtobuy">How to Buy</a>
+      <a href="#chart">Chart</a>
+      <a href="#joinus">Join Us</a>
+      <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=abcdpump" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer">Buy Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="">
+        <source src="1.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img class="hero-logo" src="logo.png" alt="SPCXCOIN" width="160" height="160" />
+        <p class="hero-tag">$SPCXCOIN on Solana</p>
+        <h1 class="hero-title">SPCXCOIN</h1>
+        <p class="hero-sub">To the Stars and Beyond</p>
+        <div class="hero-actions">
+          <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=abcdpump" class="btn btn-primary btn-glow" target="_blank" rel="noopener noreferrer">Buy on PumpSwap</a>
+          <a href="https://pump.fun/coin/abcdpump" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View on Pump.fun</a>
+        </div>
+        <div class="ca-box">
+          <span class="ca-label">Contract</span>
+          <code class="ca-value" id="ca">abcdpump</code>
+          <button type="button" class="btn-copy" id="copy-ca" aria-label="Copy contract address">Copy</button>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+        <span>Explore</span>
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Mission Brief</span>
+          <h2>About SPCX</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead">
+              SPCX Coin is the ultimate meme token on Solana inspired by SpaceX and the future of humanity among the stars.
+            </p>
+            <p>
+              Built for speed, memes, and moonshots — SPCX combines community power with the vision of interplanetary exploration. Whether you're a rocket enthusiast, degen trader, or believer in multi-planetary life, SPCX is your ticket to the next cosmic pump.
+            </p>
+            <p>
+              Zero taxes. Lightning-fast transactions. Full transparency.
+              Join the SPCX Army and let's take this coin to Mars!
+            </p>
+            <p class="about-closing"><strong>$SPCX — To the Stars and Beyond.</strong></p>
+          </div>
+          <aside class="about-stats">
+            <div class="stat-card">
+              <span class="stat-icon">🚀</span>
+              <h3>Name</h3>
+              <p>SPCXCOIN</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">✦</span>
+              <h3>Symbol</h3>
+              <p>$SPCXCOIN</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">⚡</span>
+              <h3>Chain</h3>
+              <p>Solana</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">🌙</span>
+              <h3>Tax</h3>
+              <p>0%</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="howtobuy" class="section howtobuy">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Launch Sequence</span>
+          <h2>How to Buy</h2>
+        </div>
+        <ol class="steps">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>Get a Solana Wallet</h3>
+            <p>Install Phantom, Solflare, or another Solana wallet and fund it with SOL.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Copy the Contract</h3>
+            <p>Use CA <strong>abcdpump</strong> — always verify before you swap.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Swap on PumpSwap</h3>
+            <p>Connect your wallet on PumpSwap and swap SOL for $SPCXCOIN.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">04</span>
+            <h3>Join the Army</h3>
+            <p>Follow us on X and spread the mission to Mars.</p>
+          </li>
+        </ol>
+        <div class="buy-links">
+          <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=abcdpump" class="btn btn-primary btn-glow" target="_blank" rel="noopener noreferrer">Buy on PumpSwap</a>
+          <a href="https://pump.fun/coin/abcdpump" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Open on Pump.fun</a>
+          <a href="https://dexscreener.com/solana/abcdpump" class="btn btn-outline" target="_blank" rel="noopener noreferrer">DexScreener</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="chart" class="section chart">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">Flight Telemetry</span>
+          <h2>Live Chart</h2>
+        </div>
+        <div class="chart-wrap">
+          <iframe
+            src="https://dexscreener.com/solana/abcdpump?embed=1&theme=dark&trades=0&info=0"
+            title="SPCXCOIN DexScreener chart"
+            allow="clipboard-write"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p class="chart-note">
+          <a href="https://dexscreener.com/solana/abcdpump" target="_blank" rel="noopener noreferrer">Open full chart on DexScreener →</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="joinus" class="section joinus">
+      <div class="container">
+        <div class="joinus-banner">
+          <img src="banner.png" alt="Join the SPCX Army" width="1200" height="400" />
+        </div>
+        <div class="joinus-content">
+          <div class="section-head section-head-center">
+            <span class="section-label">Crew Recruitment</span>
+            <h2>Join the SPCX Army</h2>
+            <p class="section-desc">Fuel the mission. Meme with us. Pump to the stars.</p>
+          </div>
+          <div class="social-grid">
+            <a href="https://x.com/spcxcoin_" class="social-card" target="_blank" rel="noopener noreferrer">
+              <span class="social-icon">𝕏</span>
+              <span class="social-name">Follow on X</span>
+              <span class="social-handle">@spcxcoin_</span>
+            </a>
+            <a href="https://pump.fun/coin/abcdpump" class="social-card" target="_blank" rel="noopener noreferrer">
+              <span class="social-icon">💊</span>
+              <span class="social-name">Pump.fun</span>
+              <span class="social-handle">SPCXCOIN</span>
+            </a>
+            <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=abcdpump" class="social-card social-card-highlight" target="_blank" rel="noopener noreferrer">
+              <span class="social-icon">🛸</span>
+              <span class="social-name">Buy Now</span>
+              <span class="social-handle">PumpSwap</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="logo.png" alt="" width="40" height="40" />
+    <p>© <span id="year"></span> SPCXCOIN — Not financial advice. Meme at your own risk.</p>
+    <div class="footer-links">
+      <a href="https://x.com/spcxcoin_" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://dexscreener.com/solana/abcdpump" target="_blank" rel="noopener noreferrer">Chart</a>
+      <a href="https://swap.pump.fun/?input=So11111111111111111111111111111111111111112&output=abcdpump" target="_blank" rel="noopener noreferrer">Buy</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
